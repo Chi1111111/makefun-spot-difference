@@ -1,6 +1,8 @@
 # Harbour Spot — Spot the Difference
 
-[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Chi1111111/makefun-spot-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Chi1111111/makefun-spot-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 
 An original spot-the-difference browser game, entered in the make.fun bounty
 [best-spot-the-difference-game-20261215-0400](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
@@ -22,7 +24,7 @@ the umbrella, the pier lamp, and the little boat's hull.
 ## Play
 
 Open `game/index.html` in any desktop browser — it is a single self-contained
-file, no network, no dependencies. Mouse to click, or keyboard: arrow keys move
+file, works offline, and needs no network or dependencies. Mouse to click, or keyboard: arrow keys move
 the marker, `Enter` marks, `S` switches picture, `H` hint, `R` restart,
 `N` next scene.
 
